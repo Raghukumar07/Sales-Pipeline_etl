@@ -1,3 +1,4 @@
+# Sales-Pipeline_etl
 # Sales Data Pipeline
 
 Flow: sales.csv -> pandas cleaning -> SQLite star schema -> SQL reports.
